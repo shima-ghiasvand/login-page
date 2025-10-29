@@ -1,0 +1,14 @@
+C:\Users\shiva\source\repos\login user\login user\bin\Debug\login user.exe.config
+C:\Users\shiva\source\repos\login user\login user\bin\Debug\login user.exe
+C:\Users\shiva\source\repos\login user\login user\bin\Debug\login user.pdb
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login user.csproj.AssemblyReference.cache
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login_user.Form1.resources
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login_user.login.resources
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login_user.Properties.Resources.resources
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login user.csproj.GenerateResource.cache
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login user.csproj.CoreCompileInputs.cache
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login user.exe
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login user.pdb
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login user.exe.config
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login_user.btn_register.resources
+C:\Users\shiva\source\repos\login user\login user\obj\Debug\login_user.ForgotPassword.resources
